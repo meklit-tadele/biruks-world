@@ -1,0 +1,850 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #ffffff;
+  background: #071b36;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+}
+
+.birthday-page {
+  min-height: 100vh;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 75% 45%, #123b62 0%, transparent 42%),
+    #071b36;
+}
+
+.navbar {
+  height: 90px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 38px;
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+.logo span {
+  color: #6ccef5;
+}
+
+.nav-label {
+  color: #a8c8dc;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.football-icon {
+  font-size: 27px;
+}
+
+.hero {
+  min-height: 690px;
+  padding: 65px 10% 80px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+  position: relative;
+}
+
+.hero-content {
+  z-index: 2;
+}
+
+.eyebrow {
+  color: #6ccef5;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 28px;
+}
+
+.hero h1 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(75px, 10vw, 132px);
+  line-height: 0.78;
+  font-weight: 900;
+  letter-spacing: -3px;
+}
+
+.hero h1 span {
+  color: #6ccef5;
+}
+
+.hero-description {
+  color: #b8cbdc;
+  max-width: 410px;
+  line-height: 1.9;
+  font-size: 14px;
+  margin-top: 34px;
+}
+
+.hero-button {
+  display: inline-flex;
+  gap: 35px;
+  align-items: center;
+  background: #6ccef5;
+  color: #071b36;
+  text-decoration: none;
+  padding: 17px 23px;
+  margin-top: 32px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  transition: 0.3s ease;
+}
+
+.hero-button:hover {
+  background: #ffffff;
+  transform: translateY(-4px);
+}
+
+.hero-button span {
+  font-size: 18px;
+}
+
+.hero-note {
+  color: #7695ad;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-top: 55px;
+}
+
+.hero-visual {
+  min-height: 460px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.stadium-circle {
+  width: min(370px, 80vw);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid rgba(108,206,245,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle, rgba(108,206,245,0.2), transparent 68%);
+  box-shadow: 0 0 90px rgba(57,166,221,0.15);
+  animation: glow 4s infinite alternate;
+}
+
+.circle-inner {
+  width: 82%;
+  height: 82%;
+  border: 1px dashed rgba(108,206,245,0.4);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.big-number {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 175px;
+  font-weight: 900;
+  line-height: 1;
+  color: #6ccef5;
+  text-shadow: 0 0 40px rgba(108,206,245,0.4);
+}
+
+.years-label {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: #d2eafa;
+  margin-top: 5px;
+}
+
+.star {
+  position: absolute;
+  top: 20%;
+  right: 18%;
+  color: #f8d77a;
+  font-size: 25px;
+}
+
+.floating-ball {
+  position: absolute;
+  right: 0;
+  top: 12%;
+  font-size: 65px;
+  animation: float 4s ease-in-out infinite;
+}
+
+.vertical-text {
+  position: absolute;
+  right: -35px;
+  writing-mode: vertical-rl;
+  color: #6ccef5;
+  font-size: 9px;
+  letter-spacing: 4px;
+}
+
+.visual-caption {
+  position: absolute;
+  bottom: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #9cbcd3;
+  font-size: 10px;
+  letter-spacing: 3px;
+  white-space: nowrap;
+}
+
+.about {
+  padding: 110px 12%;
+  background: #0c2947;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.about h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(42px, 6vw, 70px);
+  text-transform: uppercase;
+  max-width: 650px;
+  margin-bottom: 25px;
+}
+
+.about > p:last-child {
+  color: #b8cbdc;
+  max-width: 650px;
+  line-height: 2;
+  font-size: 15px;
+}
+
+footer {
+  padding: 30px 8%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  color: #7898b1;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(-10deg); }
+  50% { transform: translateY(-20px) rotate(15deg); }
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 50px rgba(57,166,221,0.1); }
+  to { box-shadow: 0 0 100px rgba(57,166,221,0.3); }
+}
+
+@media (max-width: 750px) {
+  .navbar {
+    height: 70px;
+    padding: 0 6%;
+  }
+
+  .nav-label {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 65px 7%;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .hero-description {
+    margin: 28px auto 0;
+  }
+
+  .hero-note {
+    margin-top: 35px;
+  }
+
+  .hero-visual {
+    min-height: 390px;
+  }
+
+  .vertical-text {
+    right: 0;
+  }
+
+  .floating-ball {
+    right: 5%;
+  }
+
+  .about {
+    padding: 75px 8%;
+    text-align: center;
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+
+.music-button {
+  background: transparent;
+  color: #6ccef5;
+  border: 1px solid #6ccef5;
+  padding: 12px 18px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.music-button:hover {
+  background: #6ccef5;
+  color: #071b36;
+  box-shadow: 0 0 20px rgba(108,206,245,0.3);
+}
+
+@media (max-width: 750px) {
+  .music-button {
+    padding: 9px 10px;
+    font-size: 8px;
+  }
+}
+
+/* Birthday photo gallery */
+.gallery {
+  padding: 100px 8%;
+  background: #0b2342;
+  color: white;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-heading h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(3rem, 6vw, 5rem);
+  line-height: 1;
+  margin: 15px 0;
+}
+
+.section-heading > p:last-child {
+  color: #b8c8d9;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.gallery-card {
+  background: #132f50;
+  padding: 15px;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.photo-placeholder {
+  min-height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1d4268;
+  border-radius: 12px;
+  font-size: 4rem;
+}
+
+.gallery-card h3 {
+  margin: 20px 0 8px;
+  font-size: 1.3rem;
+}
+
+.gallery-card p {
+  color: #b8c8d9;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 700px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    padding: 70px 6%;
+  }
+}
+
+/* Birthday letter */
+.letter {
+  padding: 110px 8%;
+  background: #f0f8fc;
+  color: #071b36;
+}
+
+.letter-content {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+}
+
+.letter-content h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(3rem, 6vw, 5rem);
+  margin: 15px 0 35px;
+}
+
+.letter-paper {
+  background: white;
+  padding: 50px;
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(7, 27, 54, 0.08);
+  text-align: left;
+  line-height: 1.9;
+  font-size: 1.05rem;
+}
+
+.letter-paper p {
+  margin-bottom: 22px;
+}
+
+.letter-signature {
+  color: #167db5;
+  font-weight: 700;
+  text-align: right;
+  margin-top: 35px;
+}
+
+@media (max-width: 600px) {
+  .letter {
+    padding: 75px 6%;
+  }
+
+  .letter-paper {
+    padding: 25px;
+  }
+}
+
+/* Manchester City birthday section */
+.city-section {
+  padding: 110px 8%;
+  background: linear-gradient(135deg, #6ccef5, #168bc5);
+  color: #071b36;
+  text-align: center;
+}
+
+.city-content {
+  max-width: 750px;
+  margin: auto;
+}
+
+.city-content h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(3.5rem, 8vw, 6rem);
+  line-height: 0.95;
+  margin: 25px 0;
+}
+
+.city-content > p:not(.eyebrow) {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 550px;
+  margin: 20px auto;
+}
+
+.city-badge {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 30px;
+  border: 2px solid #071b36;
+  border-radius: 50px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.city-small {
+  font-size: 0.9rem !important;
+  font-weight: 600;
+}
+
+/* Birthday surprise */
+.surprise-section {
+  padding: 100px 8%;
+  background: #071b36;
+  color: white;
+  text-align: center;
+}
+
+.surprise-section h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+  margin: 20px 0 35px;
+}
+
+.surprise-button {
+  background: #6ccef5;
+  color: #071b36;
+  border: none;
+  padding: 16px 30px;
+  border-radius: 50px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.surprise-button:hover {
+  transform: scale(1.05);
+}
+
+.surprise-message {
+  max-width: 600px;
+  margin: 40px auto 0;
+  padding: 35px;
+  background: #132f50;
+  border-radius: 18px;
+  line-height: 1.8;
+  animation: surpriseAppear 0.5s ease;
+}
+
+.surprise-message h3 {
+  color: #6ccef5;
+  font-size: 2rem;
+}
+
+@keyframes surpriseAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Birthday prayer */
+.prayer-section {
+  padding: 100px 8%;
+  background: #e7f6fc;
+  color: #071b36;
+  text-align: center;
+}
+
+.prayer-content {
+  max-width: 750px;
+  margin: auto;
+}
+
+.prayer-content h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+  margin: 20px 0;
+}
+
+.prayer-text {
+  font-size: 1.05rem;
+  line-height: 2;
+  color: #344b63;
+  margin: 30px auto;
+}
+
+.bible-verse {
+  margin: 40px auto 20px;
+  padding: 25px;
+  border-left: 4px solid #168bc5;
+  background: white;
+  border-radius: 12px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.7rem;
+}
+
+.bible-verse span {
+  display: block;
+  margin-top: 12px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #168bc5;
+}
+
+.prayer-ending {
+  margin-top: 25px;
+  font-weight: 700;
+}
+
+/* Navigation links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #6ccef5;
+}
+
+@media (max-width: 700px) {
+  .nav-links {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-links a {
+    font-size: 0.65rem;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 90px;
+}
+
+/* Three birthday photo galleries */
+.photo-group {
+  max-width: 1100px;
+  margin: 70px auto 0;
+}
+
+.photo-group h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 2.4rem;
+  margin-bottom: 8px;
+}
+
+.photo-group > p {
+  color: #b8c8d9;
+  margin-bottom: 25px;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.photo-grid img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 14px;
+  transition: transform 0.3s ease;
+}
+
+.photo-grid img:hover {
+  transform: scale(1.03);
+}
+
+@media (max-width: 700px) {
+  .photo-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .photo-grid img {
+    height: 190px;
+  }
+
+  .photo-group h3 {
+    font-size: 2rem;
+  }
+}
+
+/* Welcome screen */
+.welcome-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: radial-gradient(circle at top, #17436b 0%, #071b36 65%);
+  color: white;
+  text-align: center;
+}
+
+.welcome-content {
+  max-width: 700px;
+}
+
+.welcome-content .eyebrow {
+  color: #6ccef5;
+}
+
+.welcome-number {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(7rem, 20vw, 12rem);
+  line-height: .9;
+  font-weight: 800;
+  color: #6ccef5;
+  text-shadow: 0 12px 35px rgba(0,0,0,.25);
+  margin: 18px 0;
+}
+
+.welcome-content h1 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 1;
+  margin: 20px 0;
+}
+
+.welcome-content > p:not(.eyebrow) {
+  color: #d5e8f5;
+  line-height: 1.8;
+}
+
+.welcome-button {
+  margin-top: 28px;
+  padding: 17px 28px;
+  border: 0;
+  border-radius: 50px;
+  background: #6ccef5;
+  color: #071b36;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.welcome-footer {
+  margin-top: 45px;
+  font-size: .75rem;
+  letter-spacing: 2px;
+  color: #a8c6dc;
+}
+
+.welcome-number-wrap {
+  position: relative;
+  display: inline-block;
+  margin: 35px 0;
+}
+
+.welcome-number-wrap .welcome-number {
+  margin: 0;
+}
+
+.welcome-crown {
+  position: absolute;
+  top: -45px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-12deg);
+  font-size: 3.5rem;
+  z-index: 2;
+}
+
+.welcome-ball {
+  position: absolute;
+  right: -65px;
+  bottom: 15px;
+  font-size: 3rem;
+  transform: rotate(20deg);
+}
+
+.messi-number {
+  position: absolute;
+  top: 15px;
+  right: -100px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 5rem;
+  font-weight: 900;
+  color: #ffffff;
+  -webkit-text-stroke: 2px #75c9ed;
+  text-shadow: 3px 4px 0 #17436b;
+  transform: rotate(12deg);
+  z-index: 3;
+}
+
+.welcome-screen {
+  background:
+    radial-gradient(circle at 50% 35%, rgba(117, 201, 237, 0.25), transparent 35%),
+    linear-gradient(145deg, #071b36 15%, #164b75 55%, #75c9ed 100%);
+}
+
+.welcome-football-details {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.welcome-football-details span {
+  padding: 9px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.welcome-footer {
+  margin-top: 35px;
+}
+
+.messi-name {
+  position: absolute;
+  width: 180px;
+  height: 65px;
+  top: -45px;
+  right: -173px;
+  overflow: visible;
+  transform: translateX(-7px) rotate(12deg);
+  z-index: 4;
+}
+
+.messi-name text {
+  fill: #ffffff;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 36px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  stroke: #17436b;
+  stroke-width: 1px;
+  paint-order: stroke fill;
+}
